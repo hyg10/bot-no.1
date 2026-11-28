@@ -2,20 +2,10 @@
   "regime": "bearish",
   "confidence": 0.65,
   "key_events_next_24h": [
-    {
-      "name": "Weekend low liquidity (US/EU markets closed)",
-      "time": "2026-11-28 00:00 UTC",
-      "impact": "medium",
-      "expected_direction": "bearish"
-    },
-    {
-      "name": "FOMC Meeting (next scheduled)",
-      "time": "2026-12-09 00:00 UTC",
-      "impact": "high",
-      "expected_direction": "neutral"
-    }
+    {"name": "Weekend - No Major US Data Releases", "time": "2026-11-28 00:00 UTC", "impact": "low", "expected_direction": "neutral"},
+    {"name": "Asia Markets Open (Mon)", "time": "2026-11-29 00:00 UTC", "impact": "medium", "expected_direction": "bearish"}
   ],
-  "notes": "BTC $59K 하락. 지지선 $58.1K 붕괴 위험. 주말 유동성 약세.",
-  "updated": "2026-11-28 12:35:00 UTC",
-  "valid_until": "2026-11-28 16:35:00 UTC"
+  "notes": "BTC 하락세 지속, 기관 매도·청산 압력, 11월 최악 예상",
+  "updated": "2026-11-28 18:33:00 UTC",
+  "valid_until": "2026-11-28 22:33:00 UTC"
 }
