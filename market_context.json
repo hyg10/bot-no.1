@@ -1,15 +1,16 @@
 {
   "regime": "bearish",
-  "confidence": 0.70,
+  "confidence": 0.65,
+  "btc_price_usd": 58688.52,
   "key_events_next_24h": [
     {
-      "name": "No major macro events scheduled (pre-FOMC quiet period; next FOMC: Dec 8-9)",
-      "time": "2026-11-29 00:00 UTC",
-      "impact": "low",
+      "name": "December FOMC Meeting (upcoming, ~Dec 9-10)",
+      "time": "2026-12-09 19:00 UTC",
+      "impact": "high",
       "expected_direction": "neutral"
     }
   ],
-  "notes": "BTC $58K대 급락, ETF 유출·해킹 여파로 약세 지속",
-  "updated": "2026-11-29 06:33:42 UTC",
-  "valid_until": "2026-11-29 10:33:42 UTC"
+  "notes": "BTC $58.7K, 11월 내내 하락세 지속. ETF 순유출·공포 심리.",
+  "updated": "2026-11-29 12:33:00 UTC",
+  "valid_until": "2026-11-29 16:33:00 UTC"
 }
