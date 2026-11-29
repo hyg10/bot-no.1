@@ -1,11 +1,15 @@
 {
   "regime": "bearish",
-  "confidence": 0.65,
+  "confidence": 0.72,
   "key_events_next_24h": [
-    {"name": "Weekend - No Major US Data Releases", "time": "2026-11-28 00:00 UTC", "impact": "low", "expected_direction": "neutral"},
-    {"name": "Asia Markets Open (Mon)", "time": "2026-11-29 00:00 UTC", "impact": "medium", "expected_direction": "bearish"}
+    {
+      "name": "No major macro events scheduled (next FOMC: Dec 8-9)",
+      "time": "2026-11-29 00:00 UTC",
+      "impact": "low",
+      "expected_direction": "neutral"
+    }
   ],
-  "notes": "BTC 하락세 지속, 기관 매도·청산 압력, 11월 최악 예상",
-  "updated": "2026-11-28 18:33:00 UTC",
-  "valid_until": "2026-11-28 22:33:00 UTC"
+  "notes": "BTC $59K 하락세, ETF 유출·연준 긴축 우려로 공포 국면",
+  "updated": "2026-11-29 00:33:00 UTC",
+  "valid_until": "2026-11-29 04:33:00 UTC"
 }
