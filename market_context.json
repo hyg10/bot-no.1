@@ -1,22 +1,28 @@
 {
   "regime": "bearish",
-  "confidence": 0.72,
+  "confidence": 0.75,
+  "btc_price_usd": 58339.86,
   "key_events_next_24h": [
     {
-      "name": "No major macro releases (next scheduled: US Jobs Report)",
-      "time": "2026-12-04 13:30 UTC",
-      "impact": "low",
-      "expected_direction": "neutral"
+      "name": "PCE Inflation Data (Oct 2026)",
+      "time": "2026-11-30 13:30 UTC",
+      "impact": "high",
+      "expected_direction": "bearish"
     },
     {
-      "name": "FOMC Meeting (December)",
-      "time": "2026-12-08 00:00 UTC",
+      "name": "FOMC December Meeting (Dec 9-10 est.)",
+      "time": "2026-12-09 14:00 UTC",
       "impact": "high",
+      "expected_direction": "bearish"
+    },
+    {
+      "name": "BTC $58K Support Level Test",
+      "time": "2026-11-30 18:33 UTC",
+      "impact": "medium",
       "expected_direction": "bearish"
     }
   ],
-  "notes": "11월 BTC -17.5% 급락. 현재 $59,434. 약세 지속 전망.",
-  "btc_price_usd": 59434.34,
-  "updated": "2026-11-30 12:35:00 UTC",
-  "valid_until": "2026-11-30 16:35:00 UTC"
+  "notes": "BTC $58K, 8주 연속 하락. ETF 유출·연준 금리 인상 우려",
+  "updated": "2026-11-30 18:35:00 UTC",
+  "valid_until": "2026-11-30 22:35:00 UTC"
 }
