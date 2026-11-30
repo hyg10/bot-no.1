@@ -1,21 +1,22 @@
 {
   "regime": "bearish",
-  "confidence": 0.55,
+  "confidence": 0.72,
   "key_events_next_24h": [
     {
-      "name": "ISM Manufacturing PMI (Dec 1)",
-      "time": "2026-12-01 15:00 UTC",
-      "impact": "medium",
+      "name": "No major macro releases (next scheduled: US Jobs Report)",
+      "time": "2026-12-04 13:30 UTC",
+      "impact": "low",
       "expected_direction": "neutral"
     },
     {
-      "name": "Month-end portfolio rebalancing / end-of-November flows",
-      "time": "2026-11-30 21:00 UTC",
-      "impact": "low",
-      "expected_direction": "neutral"
+      "name": "FOMC Meeting (December)",
+      "time": "2026-12-08 00:00 UTC",
+      "impact": "high",
+      "expected_direction": "bearish"
     }
   ],
-  "notes": "BTC $64k대 하락 추세, 공포 심리 지속, 10월 대비 20% 하락",
-  "updated": "2026-11-30 06:00:00 UTC",
-  "valid_until": "2026-11-30 10:00:00 UTC"
+  "notes": "11월 BTC -17.5% 급락. 현재 $59,434. 약세 지속 전망.",
+  "btc_price_usd": 59434.34,
+  "updated": "2026-11-30 12:35:00 UTC",
+  "valid_until": "2026-11-30 16:35:00 UTC"
 }
