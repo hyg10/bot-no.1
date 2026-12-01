@@ -2,11 +2,26 @@
   "regime": "bearish",
   "confidence": 0.72,
   "key_events_next_24h": [
-    {"name": "BTC ETF Monthly Outflow Impact", "time": "2026-12-01 00:00 UTC", "impact": "high", "expected_direction": "bearish"},
-    {"name": "Fear & Greed Index: Extreme Fear (20)", "time": "2026-12-01 03:41 UTC", "impact": "medium", "expected_direction": "bearish"},
-    {"name": "Fed Rate Hold Watch (3.50-3.75%)", "time": "2026-12-01 18:00 UTC", "impact": "medium", "expected_direction": "neutral"}
+    {
+      "name": "US ISM Manufacturing PMI (December)",
+      "time": "2026-12-01 15:00 UTC",
+      "impact": "medium",
+      "expected_direction": "bearish"
+    },
+    {
+      "name": "US Non-Farm Payrolls (Nov 2026)",
+      "time": "2026-12-04 13:30 UTC",
+      "impact": "high",
+      "expected_direction": "bearish"
+    },
+    {
+      "name": "FOMC Rate Decision (Dec 2026, hike ~98% priced)",
+      "time": "2026-12-09 19:00 UTC",
+      "impact": "high",
+      "expected_direction": "bearish"
+    }
   ],
-  "notes": "BTC $58-61K, 극도공포(20), 11월 ETF $62억 유출, 월간 -21% 하락세",
-  "updated": "2026-12-01 09:00:00 UTC",
-  "valid_until": "2026-12-01 13:00:00 UTC"
+  "notes": "BTC $61K 부근, 11월 -22%, ETF 9일 연속 유출, 극도 공포(지수 11)",
+  "updated": "2026-12-01 06:00:00 UTC",
+  "valid_until": "2026-12-01 10:00:00 UTC"
 }
