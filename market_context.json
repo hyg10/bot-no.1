@@ -1,27 +1,15 @@
 {
   "regime": "bearish",
-  "confidence": 0.72,
+  "confidence": 0.65,
   "key_events_next_24h": [
     {
-      "name": "US ISM Manufacturing PMI (December)",
-      "time": "2026-12-01 15:00 UTC",
-      "impact": "medium",
-      "expected_direction": "bearish"
-    },
-    {
-      "name": "US Non-Farm Payrolls (Nov 2026)",
-      "time": "2026-12-04 13:30 UTC",
+      "name": "FOMC Meeting (Day 1)",
+      "time": "2026-12-08 00:00 UTC",
       "impact": "high",
-      "expected_direction": "bearish"
-    },
-    {
-      "name": "FOMC Rate Decision (Dec 2026, hike ~98% priced)",
-      "time": "2026-12-09 19:00 UTC",
-      "impact": "high",
-      "expected_direction": "bearish"
+      "expected_direction": "neutral"
     }
   ],
-  "notes": "BTC $61K 부근, 11월 -22%, ETF 9일 연속 유출, 극도 공포(지수 11)",
-  "updated": "2026-12-01 06:00:00 UTC",
-  "valid_until": "2026-12-01 10:00:00 UTC"
+  "notes": "11월 급락(-21%) 후 소폭 반등, ETF 유출 지속, 약세 흐름",
+  "updated": "2026-12-02 00:33:00 UTC",
+  "valid_until": "2026-12-02 04:33:00 UTC"
 }
