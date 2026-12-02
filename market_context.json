@@ -1,21 +1,25 @@
 {
   "regime": "bearish",
-  "confidence": 0.72,
+  "confidence": 0.62,
+  "btc_price_usd": 60037.2,
+  "price_24h_high": 61349.4,
+  "price_24h_low": 59451.0,
+  "price_24h_change_pct": -1.85,
   "key_events_next_24h": [
     {
-      "name": "BTC $60k support test",
-      "time": "2026-12-02 06:33 UTC",
-      "impact": "high",
+      "name": "BTC ETF Continued Outflows",
+      "time": "2026-12-02 00:00 UTC",
+      "impact": "medium",
       "expected_direction": "bearish"
     },
     {
-      "name": "FOMC Meeting (upcoming Dec 8-9)",
-      "time": "2026-12-08 00:00 UTC",
-      "impact": "medium",
-      "expected_direction": "neutral"
+      "name": "Fed Rate Hike Risk (October dissent, December FOMC ~Dec 9-10)",
+      "time": "2026-12-09 19:00 UTC",
+      "impact": "high",
+      "expected_direction": "bearish"
     }
   ],
-  "notes": "BTC $59,868, 8주 연속 하락, ETF 순유출 $62억, 주요 MA 하회",
-  "updated": "2026-12-02 06:35:00 UTC",
-  "valid_until": "2026-12-02 10:35:00 UTC"
+  "notes": "BTC $60K 박스권, ETF 자금 유출 지속, 금리 인상 우려",
+  "updated": "2026-12-02 12:33:00 UTC",
+  "valid_until": "2026-12-02 16:33:00 UTC"
 }
