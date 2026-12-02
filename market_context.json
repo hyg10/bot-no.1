@@ -1,15 +1,21 @@
 {
   "regime": "bearish",
-  "confidence": 0.65,
+  "confidence": 0.72,
   "key_events_next_24h": [
     {
-      "name": "FOMC Meeting (Day 1)",
-      "time": "2026-12-08 00:00 UTC",
+      "name": "BTC $60k support test",
+      "time": "2026-12-02 06:33 UTC",
       "impact": "high",
+      "expected_direction": "bearish"
+    },
+    {
+      "name": "FOMC Meeting (upcoming Dec 8-9)",
+      "time": "2026-12-08 00:00 UTC",
+      "impact": "medium",
       "expected_direction": "neutral"
     }
   ],
-  "notes": "11월 급락(-21%) 후 소폭 반등, ETF 유출 지속, 약세 흐름",
-  "updated": "2026-12-02 00:33:00 UTC",
-  "valid_until": "2026-12-02 04:33:00 UTC"
+  "notes": "BTC $59,868, 8주 연속 하락, ETF 순유출 $62억, 주요 MA 하회",
+  "updated": "2026-12-02 06:35:00 UTC",
+  "valid_until": "2026-12-02 10:35:00 UTC"
 }
