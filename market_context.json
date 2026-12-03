@@ -1,27 +1,21 @@
 {
   "regime": "bearish",
-  "confidence": 0.72,
+  "confidence": 0.75,
   "key_events_next_24h": [
     {
-      "name": "Bitcoin Spot ETF Daily Flow Report",
-      "time": "2026-12-03 21:00 UTC",
+      "name": "US November Jobs Report (NFP)",
+      "time": "2026-12-04 13:30 UTC",
       "impact": "high",
       "expected_direction": "bearish"
     },
     {
-      "name": "US Treasury Yield Movement (ongoing macro pressure)",
-      "time": "2026-12-03 14:30 UTC",
-      "impact": "medium",
-      "expected_direction": "bearish"
-    },
-    {
-      "name": "FOMC December 2026 Meeting (early Dec, ~Dec 9-10)",
-      "time": "2026-12-09 19:00 UTC",
+      "name": "FOMC Meeting Start (Dec 8-9, decision Dec 9 18:00 UTC)",
+      "time": "2026-12-08 00:00 UTC",
       "impact": "high",
-      "expected_direction": "neutral"
+      "expected_direction": "bearish"
     }
   ],
-  "notes": "BTC -4.3% 급락, ETF 순유출 지속, 국채금리 상승 압박",
-  "updated": "2026-12-03 06:35:00 UTC",
-  "valid_until": "2026-12-03 10:35:00 UTC"
+  "notes": "BTC 급락(-6%), 웨일 매도·청산 발생, FOMC 금리결정(12/9) 앞두고 약세",
+  "updated": "2026-12-03 09:00:00 UTC",
+  "valid_until": "2026-12-03 13:00:00 UTC"
 }
