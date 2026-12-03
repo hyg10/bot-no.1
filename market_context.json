@@ -1,22 +1,15 @@
 {
   "regime": "bearish",
-  "confidence": 0.65,
-  "btc_price_usd": 59303.44,
+  "confidence": 0.72,
   "key_events_next_24h": [
     {
-      "name": "Spot BTC ETF outflow streak (day 10)",
-      "time": "2026-12-02 00:00 UTC",
+      "name": "FOMC Meeting (decision Dec 9)",
+      "time": "2026-12-09 19:00 UTC",
       "impact": "high",
       "expected_direction": "bearish"
-    },
-    {
-      "name": "FOMC: No meeting scheduled (Fed holding 3.75-4%)",
-      "time": "N/A",
-      "impact": "low",
-      "expected_direction": "neutral"
     }
   ],
-  "notes": "ETF 10일 연속 유출, 청산 급증, 하방 압력 지속",
-  "updated": "2026-12-02 18:33:00 UTC",
-  "valid_until": "2026-12-02 22:33:00 UTC"
+  "notes": "11월 -24% 급락, 익스트림 피어, BTC $59K 하회",
+  "updated": "2026-12-03 00:35:00 UTC",
+  "valid_until": "2026-12-03 04:35:00 UTC"
 }
