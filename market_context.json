@@ -1,21 +1,15 @@
 {
   "regime": "bearish",
-  "confidence": 0.75,
+  "confidence": 0.65,
   "key_events_next_24h": [
     {
-      "name": "US November Jobs Report (NFP)",
+      "name": "US Non-Farm Payrolls (Nov 2026)",
       "time": "2026-12-04 13:30 UTC",
-      "impact": "high",
-      "expected_direction": "bearish"
-    },
-    {
-      "name": "FOMC Meeting Start (Dec 8-9, decision Dec 9 18:00 UTC)",
-      "time": "2026-12-08 00:00 UTC",
       "impact": "high",
       "expected_direction": "bearish"
     }
   ],
-  "notes": "BTC 급락(-6%), 웨일 매도·청산 발생, FOMC 금리결정(12/9) 앞두고 약세",
-  "updated": "2026-12-03 09:00:00 UTC",
-  "valid_until": "2026-12-03 13:00:00 UTC"
+  "notes": "BTC 급락 $51.7k, 11월 최악 반등 실패. 고용지표 주목",
+  "updated": "2026-12-03 18:34:00 UTC",
+  "valid_until": "2026-12-03 22:34:00 UTC"
 }
