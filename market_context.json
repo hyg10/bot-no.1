@@ -1,21 +1,21 @@
 {
-  "regime": "neutral",
-  "confidence": 0.35,
+  "regime": "bearish",
+  "confidence": 0.75,
   "key_events_next_24h": [
     {
-      "name": "US Nonfarm Payrolls (Employment Report)",
+      "name": "US Non-Farm Payrolls (Employment Report)",
       "time": "2026-12-04 13:30 UTC",
       "impact": "high",
       "expected_direction": "neutral"
     },
     {
-      "name": "FOMC Meeting Dec 9-10 (rate decision on Dec 10)",
-      "time": "2026-12-10 19:00 UTC",
+      "name": "FOMC Meeting Begins (Dec 8-9, rate decision Dec 9)",
+      "time": "2026-12-08 14:00 UTC",
       "impact": "high",
-      "expected_direction": "neutral"
+      "expected_direction": "bearish"
     }
   ],
-  "notes": "11월 최악 하락 후 반등, 오늘 고용지표·12/9 FOMC 고위험",
-  "updated": "2026-12-04 00:30:00 UTC",
-  "valid_until": "2026-12-04 04:30:00 UTC"
+  "notes": "BTC -11% 급락, 극단적 공포. 고용지표·FOMC 앞두고 하방 압력 지속",
+  "updated": "2026-12-04 05:30:00 UTC",
+  "valid_until": "2026-12-04 09:30:00 UTC"
 }
