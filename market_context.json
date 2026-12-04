@@ -1,15 +1,21 @@
 {
-  "regime": "bearish",
-  "confidence": 0.65,
+  "regime": "neutral",
+  "confidence": 0.35,
   "key_events_next_24h": [
     {
-      "name": "US Non-Farm Payrolls (Nov 2026)",
+      "name": "US Nonfarm Payrolls (Employment Report)",
       "time": "2026-12-04 13:30 UTC",
       "impact": "high",
-      "expected_direction": "bearish"
+      "expected_direction": "neutral"
+    },
+    {
+      "name": "FOMC Meeting Dec 9-10 (rate decision on Dec 10)",
+      "time": "2026-12-10 19:00 UTC",
+      "impact": "high",
+      "expected_direction": "neutral"
     }
   ],
-  "notes": "BTC 급락 $51.7k, 11월 최악 반등 실패. 고용지표 주목",
-  "updated": "2026-12-03 18:34:00 UTC",
-  "valid_until": "2026-12-03 22:34:00 UTC"
+  "notes": "11월 최악 하락 후 반등, 오늘 고용지표·12/9 FOMC 고위험",
+  "updated": "2026-12-04 00:30:00 UTC",
+  "valid_until": "2026-12-04 04:30:00 UTC"
 }
