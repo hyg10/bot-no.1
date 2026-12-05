@@ -1,21 +1,16 @@
 {
   "regime": "bearish",
   "confidence": 0.75,
+  "btc_price_approx": 46500,
   "key_events_next_24h": [
     {
-      "name": "AI/Quantum Encryption Threat Fallout (ongoing)",
-      "time": "2026-12-05 00:00 UTC",
+      "name": "FOMC Meeting (Day 1 of 2)",
+      "time": "2026-12-08 14:00 UTC",
       "impact": "high",
       "expected_direction": "bearish"
-    },
-    {
-      "name": "FOMC Meeting Start (Rate Decision Dec 9 19:00 UTC)",
-      "time": "2026-12-08 00:00 UTC",
-      "impact": "high",
-      "expected_direction": "neutral"
     }
   ],
-  "notes": "BTC $51k대 급락, 양자컴·AI 암호화 위협 및 ETF 순유출",
-  "updated": "2026-12-05 00:33:34 UTC",
-  "valid_until": "2026-12-05 04:33:34 UTC"
+  "notes": "11월 23% 폭락 후 지속 하락, 공포탐욕지수 4, FOMC D-3",
+  "updated": "2026-12-05 06:33:15 UTC",
+  "valid_until": "2026-12-05 10:33:15 UTC"
 }
