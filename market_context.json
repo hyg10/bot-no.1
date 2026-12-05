@@ -1,21 +1,15 @@
 {
   "regime": "bearish",
-  "confidence": 0.78,
+  "confidence": 0.75,
   "key_events_next_24h": [
     {
-      "name": "FOMC December Meeting (Day 1)",
-      "time": "2026-12-08 00:00 UTC",
+      "name": "Pre-FOMC Positioning (Meeting Dec 8-9, Decision Dec 9 14:00 ET)",
+      "time": "2026-12-06 00:00 UTC",
       "impact": "high",
-      "expected_direction": "bearish"
-    },
-    {
-      "name": "FOMC Rate Decision",
-      "time": "2026-12-09 19:00 UTC",
-      "impact": "high",
-      "expected_direction": "bearish"
+      "expected_direction": "neutral"
     }
   ],
-  "notes": "BTC 주간 -26% 급락, FOMC 12/9 금리결정 대기, 약세 지속",
-  "updated": "2026-12-05 07:00:00 UTC",
-  "valid_until": "2026-12-05 11:00:00 UTC"
+  "notes": "NSA 양자경고로 BTC $41K 폭락, 반등 불확실",
+  "updated": "2026-12-05 18:33:00 UTC",
+  "valid_until": "2026-12-05 22:33:00 UTC"
 }
