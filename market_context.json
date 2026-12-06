@@ -1,27 +1,21 @@
 {
   "regime": "bearish",
-  "confidence": 0.75,
+  "confidence": 0.65,
   "key_events_next_24h": [
     {
-      "name": "Market Stabilization After Flash Crash (Dec 4-5)",
-      "time": "2026-12-06 12:00 UTC",
-      "impact": "medium",
-      "expected_direction": "neutral"
-    },
-    {
-      "name": "FOMC Meeting Begins (Rate Decision Dec 9)",
+      "name": "FOMC Meeting Start (Dec 8-9)",
       "time": "2026-12-08 14:00 UTC",
       "impact": "high",
-      "expected_direction": "bearish"
+      "expected_direction": "neutral"
     },
     {
-      "name": "November CPI Release",
-      "time": "2026-12-10 13:30 UTC",
+      "name": "Quantum Computing Crypto Concern (ongoing)",
+      "time": "2026-12-06 00:00 UTC",
       "impact": "high",
-      "expected_direction": "neutral"
+      "expected_direction": "bearish"
     }
   ],
-  "notes": "BTC $42-45k 급락, NSA양자우려·극도공포(지수4), 하락세",
-  "updated": "2026-12-06 05:30:00 UTC",
-  "valid_until": "2026-12-06 09:30:00 UTC"
+  "notes": "양자컴퓨팅 공포로 BTC 13% 급락, 극도의 공포 국면. FOMC 대기",
+  "updated": "2026-12-06 06:00:00 UTC",
+  "valid_until": "2026-12-06 10:00:00 UTC"
 }
