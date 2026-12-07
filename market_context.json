@@ -1,20 +1,21 @@
 {
   "regime": "bearish",
   "confidence": 0.78,
-  "btc_price_usd": 46092.46,
-  "btc_24h_range": {
-    "low": 42532.89,
-    "high": 47317.79
-  },
   "key_events_next_24h": [
     {
-      "name": "FOMC Meeting Day 1 (Dec 8-9, Rate Decision Dec 9 14:00 ET)",
-      "time": "2026-12-08 14:00 UTC",
+      "name": "FOMC Meeting Day 1 (2-day meeting begins)",
+      "time": "2026-12-08 00:00 UTC",
+      "impact": "high",
+      "expected_direction": "bearish"
+    },
+    {
+      "name": "FOMC Rate Decision - 25bps hike expected (3.75%->4.00%)",
+      "time": "2026-12-09 19:00 UTC",
       "impact": "high",
       "expected_direction": "bearish"
     }
   ],
-  "notes": "양자컴퓨팅 공포로 BTC 14% 급락, 공포지수 극단, ETF 연속유출 지속",
-  "updated": "2026-12-06 18:33:00 UTC",
-  "valid_until": "2026-12-06 22:33:00 UTC"
+  "notes": "양자컴퓨팅 우려·FOMC금리인상 예상으로 BTC 급락, 8주 연속 하락세",
+  "updated": "2026-12-07 12:00:00 UTC",
+  "valid_until": "2026-12-07 16:00:00 UTC"
 }
