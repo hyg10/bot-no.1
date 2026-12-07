@@ -1,22 +1,22 @@
 {
-  "regime": "neutral",
-  "confidence": 0.45,
-  "btc_price_usd": 48056.52,
+  "regime": "bearish",
+  "confidence": 0.78,
+  "btc_price_usd": 47100.42,
   "key_events_next_24h": [
     {
-      "name": "FOMC Rate Decision (Fed)",
+      "name": "FOMC Rate Decision (Dec 9)",
       "time": "2026-12-09 19:00 UTC",
       "impact": "high",
-      "expected_direction": "neutral"
+      "expected_direction": "bearish"
     },
     {
-      "name": "Post-Quantum Panic Recovery (ongoing)",
-      "time": "2026-12-07 06:30 UTC",
-      "impact": "medium",
-      "expected_direction": "bullish"
+      "name": "FOMC Press Conference",
+      "time": "2026-12-09 19:30 UTC",
+      "impact": "high",
+      "expected_direction": "bearish"
     }
   ],
-  "notes": "양자컴퓨터 공포 완화, BTC 반등 중. FOMC(12/9) 대기.",
-  "updated": "2026-12-07 06:33:00 UTC",
-  "valid_until": "2026-12-07 10:33:00 UTC"
+  "notes": "극도 공포(지수4-6), FOMC 금리인상 예상, BTC $47K 하락세",
+  "updated": "2026-12-07 12:35:00 UTC",
+  "valid_until": "2026-12-07 16:35:00 UTC"
 }
