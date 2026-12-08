@@ -1,25 +1,21 @@
 {
   "regime": "bearish",
-  "confidence": 0.70,
-  "current_price_usd": 48107,
-  "price_24h_high": 48774,
-  "price_24h_low": 45553,
-  "price_change_24h_pct": 4.37,
+  "confidence": 0.65,
   "key_events_next_24h": [
     {
-      "name": "FOMC Meeting Day 1 (Dec 9-10 decision pending)",
+      "name": "FOMC Rate Decision (Fed Chair Warsh)",
       "time": "2026-12-09 19:00 UTC",
       "impact": "high",
-      "expected_direction": "neutral"
+      "expected_direction": "bearish"
     },
     {
-      "name": "November CPI Release",
+      "name": "US CPI Data Release",
       "time": "2026-12-10 13:30 UTC",
       "impact": "high",
       "expected_direction": "neutral"
     }
   ],
-  "notes": "양자컴퓨팅 우려 급락 후 반등, FOMC 결정 임박 불확실성 높음",
-  "updated": "2026-12-07 18:35:00 UTC",
-  "valid_until": "2026-12-07 22:35:00 UTC"
+  "notes": "양자컴퓨팅 우려로 BTC 급락 후 $48K 반등, FOMC 금리인상 가능성 높아 하락 압력 지속",
+  "updated": "2026-12-08 00:33:25 UTC",
+  "valid_until": "2026-12-08 04:33:25 UTC"
 }
