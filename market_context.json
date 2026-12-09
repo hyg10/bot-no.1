@@ -1,27 +1,22 @@
 {
   "regime": "bearish",
-  "confidence": 0.75,
+  "confidence": 0.72,
+  "btc_price_usd": 47595.36,
   "key_events_next_24h": [
     {
-      "name": "FOMC Rate Decision (Dec 9)",
+      "name": "FOMC Rate Decision (Dec 2026 Meeting)",
       "time": "2026-12-09 19:00 UTC",
       "impact": "high",
       "expected_direction": "bearish"
     },
     {
-      "name": "Fed Chair Press Conference",
-      "time": "2026-12-09 19:30 UTC",
-      "impact": "high",
-      "expected_direction": "bearish"
-    },
-    {
-      "name": "November CPI Release",
+      "name": "US November CPI Report (8:30 AM ET)",
       "time": "2026-12-10 13:30 UTC",
       "impact": "high",
-      "expected_direction": "bearish"
+      "expected_direction": "neutral"
     }
   ],
-  "notes": "FOMC 금리 인상 임박, BTC 급락세 지속. 극도 공포 국면",
-  "updated": "2026-12-09 00:32:59 UTC",
-  "valid_until": "2026-12-09 04:32:59 UTC"
+  "notes": "BTC 급락세, FOMC 금리인상 임박, 극도 공포 심리, CPI 발표 대기",
+  "updated": "2026-12-09 06:35:00 UTC",
+  "valid_until": "2026-12-09 10:35:00 UTC"
 }
