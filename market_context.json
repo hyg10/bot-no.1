@@ -1,22 +1,33 @@
 {
   "regime": "bearish",
-  "confidence": 0.72,
-  "btc_price_usd": 47595.36,
+  "confidence": 0.75,
+  "btc_price_usd": 47600,
   "key_events_next_24h": [
     {
-      "name": "FOMC Rate Decision (Dec 2026 Meeting)",
+      "name": "FOMC Rate Decision (December 2026)",
       "time": "2026-12-09 19:00 UTC",
       "impact": "high",
-      "expected_direction": "bearish"
+      "expected_direction": "bearish",
+      "note": "99.6% market probability of rate hike; hawkish outcome likely; BTC at ~$47.6K stalling ahead of decision"
     },
     {
-      "name": "US November CPI Report (8:30 AM ET)",
-      "time": "2026-12-10 13:30 UTC",
+      "name": "Fed Chair Press Conference",
+      "time": "2026-12-09 19:30 UTC",
       "impact": "high",
-      "expected_direction": "neutral"
+      "expected_direction": "bearish",
+      "note": "Post-FOMC forward guidance; hawkish tone could push BTC toward $40K support"
     }
   ],
-  "notes": "BTC 급락세, FOMC 금리인상 임박, 극도 공포 심리, CPI 발표 대기",
-  "updated": "2026-12-09 06:35:00 UTC",
-  "valid_until": "2026-12-09 10:35:00 UTC"
+  "notes": "극단적 공포, ETF 6주 연속 유출, FOMC 금리결정(오후7시UTC)",
+  "updated": "2026-12-09 12:33:13 UTC",
+  "valid_until": "2026-12-09 16:33:13 UTC",
+  "analysis_summary": {
+    "btc_price": "~$47,600 (down ~62% from $126K ATH in Oct 2025)",
+    "fear_greed_index": 11,
+    "fear_greed_label": "Extreme Fear",
+    "etf_flows": "6 consecutive weeks of outflows; $7.8B total; BlackRock IBIT largest weekly outflow since launch",
+    "macro": "FOMC decision TODAY at 19:00 UTC; market pricing ~99.6% rate hike probability",
+    "quantum_risk": "Quantum computing concerns cited as additional Bitcoin headwind",
+    "regime_basis": "Bearish: price collapse (-62% from ATH), extreme fear sentiment, sustained ETF outflows, hawkish Fed catalyst imminent"
+  }
 }
