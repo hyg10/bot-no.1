@@ -1,31 +1,21 @@
 {
   "regime": "bearish",
-  "confidence": 0.78,
-  "btc_price_usd": 48740,
+  "confidence": 0.65,
   "key_events_next_24h": [
     {
-      "name": "FOMC Rate Decision (Chair Warsh Press Conference)",
-      "time": "2026-12-09 19:00 UTC",
+      "name": "FOMC Rate Decision Aftermath (Dec 9 rate hike digest)",
+      "time": "2026-12-10 00:00 UTC",
       "impact": "high",
-      "expected_direction": "bearish",
-      "detail": "Rate hike to 4.00-4.25% expected (95% probability). Crypto historically selloff on hikes."
+      "expected_direction": "bearish"
     },
     {
-      "name": "November CPI Data Release",
-      "time": "2026-12-10 13:30 UTC",
-      "impact": "high",
-      "expected_direction": "neutral",
-      "detail": "First CPI the FOMC won't have seen before this meeting. Hot print = further bearish pressure."
+      "name": "BTC Quantum Computing Risk - Ongoing market reassessment",
+      "time": "2026-12-10 12:00 UTC",
+      "impact": "medium",
+      "expected_direction": "neutral"
     }
   ],
-  "signals": {
-    "fear_greed_index": "extreme_fear",
-    "fear_greed_streak_days": 14,
-    "btc_etf_flow_usd": -715610000,
-    "quantum_risk_sentiment": "elevated",
-    "institutional_action": "BlackRock deposited 8057 BTC to Coinbase Prime (selling signal)"
-  },
-  "notes": "양자우려·기관매도·Fed금리인상 예상으로 BTC $49K 급락",
-  "updated": "2026-12-09 12:30:00 UTC",
-  "valid_until": "2026-12-09 16:30:00 UTC"
+  "notes": "양자우려 완화로 $50K 반등, 연준 금리인상 지속 약세",
+  "updated": "2026-12-10 00:33:27 UTC",
+  "valid_until": "2026-12-10 04:33:27 UTC"
 }
