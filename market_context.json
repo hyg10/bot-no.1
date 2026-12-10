@@ -1,10 +1,16 @@
 {
   "regime": "bearish",
-  "confidence": 0.75,
+  "confidence": 0.65,
   "key_events_next_24h": [
     {
-      "name": "Post-FOMC Market Reaction (Dec 9 decision)",
-      "time": "2026-12-10 00:00 UTC",
+      "name": "US November CPI Data Release",
+      "time": "2026-12-10 13:30 UTC",
+      "impact": "high",
+      "expected_direction": "bearish"
+    },
+    {
+      "name": "Post-FOMC Market Digestion (Dec 8-9 meeting concluded)",
+      "time": "2026-12-10 18:00 UTC",
       "impact": "high",
       "expected_direction": "bearish"
     },
@@ -15,7 +21,7 @@
       "expected_direction": "bearish"
     }
   ],
-  "notes": "BTC $48K, 양자우려·ETF유출·극공포로 급락 지속",
-  "updated": "2026-12-10 12:33:00 UTC",
-  "valid_until": "2026-12-10 16:33:00 UTC"
+  "notes": "CPI 발표·FOMC 매파·ETF유출·극공포 지속, 단기 반등 시도",
+  "updated": "2026-12-10 13:30:00 UTC",
+  "valid_until": "2026-12-10 17:30:00 UTC"
 }
