@@ -3,19 +3,25 @@
   "confidence": 0.65,
   "key_events_next_24h": [
     {
-      "name": "FOMC Rate Decision Aftermath (Dec 9 rate hike digest)",
+      "name": "November CPI Release (US)",
+      "time": "2026-12-10 13:30 UTC",
+      "impact": "high",
+      "expected_direction": "bearish"
+    },
+    {
+      "name": "FOMC +25bps Rate Hike Aftermath (Dec 9 decision)",
       "time": "2026-12-10 00:00 UTC",
       "impact": "high",
       "expected_direction": "bearish"
     },
     {
-      "name": "BTC Quantum Computing Risk - Ongoing market reassessment",
-      "time": "2026-12-10 12:00 UTC",
+      "name": "November PPI Release (US)",
+      "time": "2026-12-15 13:30 UTC",
       "impact": "medium",
-      "expected_direction": "neutral"
+      "expected_direction": "bearish"
     }
   ],
-  "notes": "양자우려 완화로 $50K 반등, 연준 금리인상 지속 약세",
-  "updated": "2026-12-10 00:33:27 UTC",
-  "valid_until": "2026-12-10 04:33:27 UTC"
+  "notes": "BTC 약 $46K, 연준 금리인상 여파·CPI 발표 앞두고 극도 공포",
+  "updated": "2026-12-10 05:00:00 UTC",
+  "valid_until": "2026-12-10 09:00:00 UTC"
 }
