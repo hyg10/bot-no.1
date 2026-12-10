@@ -1,27 +1,21 @@
 {
   "regime": "bearish",
-  "confidence": 0.65,
+  "confidence": 0.75,
   "key_events_next_24h": [
     {
-      "name": "November CPI Release (US)",
-      "time": "2026-12-10 13:30 UTC",
-      "impact": "high",
-      "expected_direction": "bearish"
-    },
-    {
-      "name": "FOMC +25bps Rate Hike Aftermath (Dec 9 decision)",
+      "name": "Post-FOMC Market Reaction (Dec 9 decision)",
       "time": "2026-12-10 00:00 UTC",
       "impact": "high",
       "expected_direction": "bearish"
     },
     {
-      "name": "November PPI Release (US)",
-      "time": "2026-12-15 13:30 UTC",
+      "name": "BTC ETF Daily Flow Data",
+      "time": "2026-12-10 20:00 UTC",
       "impact": "medium",
       "expected_direction": "bearish"
     }
   ],
-  "notes": "BTC 약 $46K, 연준 금리인상 여파·CPI 발표 앞두고 극도 공포",
-  "updated": "2026-12-10 05:00:00 UTC",
-  "valid_until": "2026-12-10 09:00:00 UTC"
+  "notes": "BTC $48K, 양자우려·ETF유출·극공포로 급락 지속",
+  "updated": "2026-12-10 12:33:00 UTC",
+  "valid_until": "2026-12-10 16:33:00 UTC"
 }
