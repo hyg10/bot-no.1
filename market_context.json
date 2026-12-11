@@ -1,28 +1,46 @@
 {
   "regime": "bearish",
-  "confidence": 0.65,
+  "confidence": 0.72,
+  "btc_price_usd": 46521,
   "key_events_next_24h": [
     {
-      "name": "Fed Rate Hike Aftermath (Dec 9-10 FOMC: +25bp to 4.00-4.25%)",
-      "time": "2026-12-09 19:00 UTC",
+      "name": "Post-FOMC rate hike digestion (Dec 9 decision)",
+      "time": "2026-12-11 00:00 UTC",
       "impact": "high",
       "expected_direction": "bearish"
     },
     {
-      "name": "US Employment Report (Oct-Nov combined)",
-      "time": "2026-12-16 13:30 UTC",
+      "name": "Post-CPI digestion (Nov CPI released Dec 10, 08:30 ET)",
+      "time": "2026-12-11 00:00 UTC",
       "impact": "high",
       "expected_direction": "bearish"
     },
     {
-      "name": "US CPI Release (Oct-Nov combined)",
-      "time": "2026-12-18 13:30 UTC",
-      "impact": "high",
-      "expected_direction": "bearish"
+      "name": "Weekend thin liquidity window (Dec 12-13)",
+      "time": "2026-12-12 00:00 UTC",
+      "impact": "medium",
+      "expected_direction": "neutral"
     }
   ],
-  "notes": "Fed 25bp 인상·BTC 11월 대비 -20%·하락 지속",
-  "btc_price_estimate": 80750,
-  "updated": "2026-12-11 06:33:07 UTC",
-  "valid_until": "2026-12-11 10:33:07 UTC"
+  "notes": "Fed 금리인상·CPI 충격, BTC $46K대 약세 지속",
+  "updated": "2026-12-11 12:00:00 UTC",
+  "valid_until": "2026-12-11 16:00:00 UTC",
+  "analysis_summary": {
+    "btc_range_recent": "$41K-$48K (Dec 3-11)",
+    "sentiment": "extreme_fear",
+    "etf_flows": "outflows",
+    "major_drivers": [
+      "Fed rate hike Dec 9 (tightening cycle ongoing)",
+      "November CPI released hot Dec 10",
+      "Spot ETF net outflows ~$180M/day",
+      "Institutional selling (Strategy MSTR -$23B unrealized loss)",
+      "Quantum computing BTC security concerns",
+      "Deutsche Bank: BTC faces perfect storm"
+    ],
+    "positive_factors": [
+      "Whales accumulated ~85K BTC (Glassnode)",
+      "Italy Banca Sella launching BTC trading",
+      "Recovery from $41K low to $46-47K range"
+    ]
+  }
 }
