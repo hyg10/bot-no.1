@@ -1,46 +1,10 @@
 {
   "regime": "bearish",
-  "confidence": 0.72,
-  "btc_price_usd": 46521,
+  "confidence": 0.65,
   "key_events_next_24h": [
-    {
-      "name": "Post-FOMC rate hike digestion (Dec 9 decision)",
-      "time": "2026-12-11 00:00 UTC",
-      "impact": "high",
-      "expected_direction": "bearish"
-    },
-    {
-      "name": "Post-CPI digestion (Nov CPI released Dec 10, 08:30 ET)",
-      "time": "2026-12-11 00:00 UTC",
-      "impact": "high",
-      "expected_direction": "bearish"
-    },
-    {
-      "name": "Weekend thin liquidity window (Dec 12-13)",
-      "time": "2026-12-12 00:00 UTC",
-      "impact": "medium",
-      "expected_direction": "neutral"
-    }
+    {"name": "No major scheduled macro events", "time": "2026-12-11 00:00 UTC", "impact": "low", "expected_direction": "neutral"}
   ],
-  "notes": "Fed 금리인상·CPI 충격, BTC $46K대 약세 지속",
-  "updated": "2026-12-11 12:00:00 UTC",
-  "valid_until": "2026-12-11 16:00:00 UTC",
-  "analysis_summary": {
-    "btc_range_recent": "$41K-$48K (Dec 3-11)",
-    "sentiment": "extreme_fear",
-    "etf_flows": "outflows",
-    "major_drivers": [
-      "Fed rate hike Dec 9 (tightening cycle ongoing)",
-      "November CPI released hot Dec 10",
-      "Spot ETF net outflows ~$180M/day",
-      "Institutional selling (Strategy MSTR -$23B unrealized loss)",
-      "Quantum computing BTC security concerns",
-      "Deutsche Bank: BTC faces perfect storm"
-    ],
-    "positive_factors": [
-      "Whales accumulated ~85K BTC (Glassnode)",
-      "Italy Banca Sella launching BTC trading",
-      "Recovery from $41K low to $46-47K range"
-    ]
-  }
+  "notes": "양자컴퓨터 공포 후 반등 중, BTC -46% 연간, 극도공포 지속",
+  "updated": "2026-12-11 18:33:07 UTC",
+  "valid_until": "2026-12-11 22:33:07 UTC"
 }
