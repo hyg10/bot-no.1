@@ -1,42 +1,22 @@
 {
   "regime": "bearish",
-  "confidence": 0.75,
-  "btc_price_usd": 47715.69,
-  "key_events_next_24h": [],
-  "upcoming_events": [
+  "confidence": 0.72,
+  "btc_price_usd": 47702.02,
+  "key_events_next_24h": [
     {
-      "name": "US PPI (November 2026)",
-      "time": "2026-12-15 08:30 UTC",
+      "name": "Post-FOMC digestion (Fed hiked +25bp to 4.00-4.25% on Dec 9-10)",
+      "time": "2026-12-12 18:00 UTC",
       "impact": "high",
-      "expected_direction": "bearish",
-      "note": "Inflation still elevated at 3.7% CPI; hot PPI would reinforce Fed hawkishness"
-    }
-  ],
-  "recent_events": [
-    {
-      "name": "FOMC Rate Hike +25bps",
-      "time": "2026-12-09 19:00 UTC",
-      "impact": "high",
-      "direction": "bearish",
-      "note": "Fed raised to 4.00-4.25% unanimously; signaled more hikes in 2027"
+      "expected_direction": "bearish"
     },
     {
-      "name": "CPI November 2026 Release",
-      "time": "2026-12-10 08:30 UTC",
-      "impact": "high",
-      "direction": "bearish",
-      "note": "CPI 3.7% YoY, in-line but still elevated; supports continued Fed tightening"
+      "name": "ECB rate decision (upcoming Dec 17, hawkish spillover risk)",
+      "time": "2026-12-17 13:15 UTC",
+      "impact": "medium",
+      "expected_direction": "bearish"
     }
   ],
-  "notes": "연준 금리인상·극단공포·BTC $47K 반등시도",
-  "analysis": {
-    "sentiment_index": "Extreme Fear (~5-11, historic low)",
-    "btc_24h_range": "45620-47860",
-    "btc_24h_change_pct": "+1.99",
-    "fed_rate": "4.00-4.25%",
-    "cpi_yoy": "3.7%",
-    "institutional_note": "BlackRock deposited 8,057 BTC to Coinbase Prime on Dec 4; Deutsche Bank warned of 'perfect storm' for BTC"
-  },
-  "updated": "2026-12-12 12:35:00 UTC",
-  "valid_until": "2026-12-12 16:35:00 UTC"
+  "notes": "Fed 금리인상, BTC $41K 급락 후 반등. 극심한 공포. 하락세.",
+  "updated": "2026-12-12 18:34:00 UTC",
+  "valid_until": "2026-12-12 22:34:00 UTC"
 }
