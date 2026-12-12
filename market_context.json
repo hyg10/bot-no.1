@@ -1,8 +1,21 @@
 {
   "regime": "bearish",
-  "confidence": 0.70,
-  "key_events_next_24h": [],
-  "notes": "연준 금리인상 후 BTC $47K, 극심한 공포 지속, 추가 인상 전망",
-  "updated": "2026-12-12 00:35:00 UTC",
-  "valid_until": "2026-12-12 04:35:00 UTC"
+  "confidence": 0.65,
+  "key_events_next_24h": [
+    {
+      "name": "FOMC December Meeting (Completed Dec 9)",
+      "time": "2026-12-09 19:00 UTC",
+      "impact": "high",
+      "expected_direction": "bearish"
+    },
+    {
+      "name": "CPI Data Release (tentative Dec 18)",
+      "time": "2026-12-18 13:30 UTC",
+      "impact": "high",
+      "expected_direction": "bearish"
+    }
+  ],
+  "notes": "FOMC 25bp 인상, 극도공포지수(5), BTC $47K 약세",
+  "updated": "2026-12-12 06:00:00 UTC",
+  "valid_until": "2026-12-12 10:00:00 UTC"
 }
