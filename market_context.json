@@ -1,10 +1,8 @@
 {
   "regime": "bearish",
-  "confidence": 0.65,
-  "key_events_next_24h": [
-    {"name": "No major scheduled macro events", "time": "2026-12-11 00:00 UTC", "impact": "low", "expected_direction": "neutral"}
-  ],
-  "notes": "양자컴퓨터 공포 후 반등 중, BTC -46% 연간, 극도공포 지속",
-  "updated": "2026-12-11 18:33:07 UTC",
-  "valid_until": "2026-12-11 22:33:07 UTC"
+  "confidence": 0.70,
+  "key_events_next_24h": [],
+  "notes": "연준 금리인상 후 BTC $47K, 극심한 공포 지속, 추가 인상 전망",
+  "updated": "2026-12-12 00:35:00 UTC",
+  "valid_until": "2026-12-12 04:35:00 UTC"
 }
