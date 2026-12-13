@@ -1,10 +1,8 @@
 {
   "regime": "bearish",
-  "confidence": 0.60,
-  "key_events_next_24h": [
-    {"name": "No major macro events scheduled", "time": "2026-12-13 00:00 UTC", "impact": "low", "expected_direction": "neutral"}
-  ],
-  "notes": "극도 공포심리, BTC ~$56K, 센티멘트 역대 최저치",
-  "updated": "2026-12-13 00:32:00 UTC",
-  "valid_until": "2026-12-13 04:32:00 UTC"
+  "confidence": 0.6,
+  "key_events_next_24h": [],
+  "notes": "FOMC 금리인상(4.25%), 공포심리 극단(F&G=5), BTC $48K 반등",
+  "updated": "2026-12-13 06:32:00 UTC",
+  "valid_until": "2026-12-13 10:32:00 UTC"
 }
