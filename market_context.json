@@ -1,21 +1,21 @@
 {
   "regime": "bearish",
-  "confidence": 0.75,
+  "confidence": 0.55,
   "key_events_next_24h": [
     {
-      "name": "FOMC December Meeting (completed Dec 9-10)",
-      "time": "2026-12-10 19:00 UTC",
+      "name": "Fed Rate Hike Aftermath (Dec 9 +25bps to 4.00-4.25%)",
+      "time": "2026-12-14 00:00 UTC",
       "impact": "high",
       "expected_direction": "bearish"
     },
     {
-      "name": "Post-FOMC market digestion / rate hike aftermath",
-      "time": "2026-12-14 00:00 UTC",
+      "name": "Spot BTC ETF Daily Flow Data",
+      "time": "2026-12-14 20:00 UTC",
       "impact": "medium",
-      "expected_direction": "bearish"
+      "expected_direction": "neutral"
     }
   ],
-  "notes": "극도의 공포 25일 지속, 연준 금리인상(4-4.25%) 하락세",
-  "updated": "2026-12-14 00:32:00 UTC",
-  "valid_until": "2026-12-14 04:32:00 UTC"
+  "notes": "연준 금리인상(4.25%) 후 약세, ETF 유입 소폭 긍정",
+  "updated": "2026-12-14 06:32:00 UTC",
+  "valid_until": "2026-12-14 10:32:00 UTC"
 }
